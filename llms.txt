@@ -1,0 +1,14 @@
+# telemetry-init
+
+> . Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+
+## Crates
+
+- [telemetry-init](https://docs.rs/telemetry-init): v?, 
+
+## Docs
+
+- [telemetry-init site](https://telemetry-init.wyattau.com/)
+- [Source](https://github.com/WyattAu/telemetry-init)
+- [Wyatt's Notes hub](https://wyattsnotes.wyattau.com/)
+- [Estate tools](https://tools.wyattau.com/)
