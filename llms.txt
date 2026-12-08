@@ -1,10 +1,10 @@
 # telemetry-init
 
-> . Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+> One-call observability bootstrap for Rust services: tracing + metrics + OTLP wired with estate defaults. Part of the WyattAu estate: https://wyattsnotes.wyattau.com
 
 ## Crates
 
-- [telemetry-init](https://docs.rs/telemetry-init): v?, 
+- [telemetry-init](https://docs.rs/telemetry-init): v1.0.1, One-call observability bootstrap for Rust services: tracing + metrics + OTLP wired with estate defaults
 
 ## Docs
 
