@@ -126,3 +126,15 @@ non-contractual behaviours.
 
 Licensed under either of [Apache-2.0](LICENSE-APACHE) or [MIT](LICENSE-MIT)
 at your option.
+
+## Where the truth lives
+
+| Concern | File |
+|---|---|
+| Contract and usage | `README.md` |
+| Crate manifest | `Cargo.toml` |
+| Implementation | `src/` |
+| Test coverage | `tests/` |
+| Supply chain evidence | `supply-chain/` |
+| Release history | `CHANGELOG.md` |
+| Security policy | `SECURITY.md` |

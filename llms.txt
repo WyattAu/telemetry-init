@@ -1,0 +1,11 @@
+# telemetry-init
+
+> One-call observability bootstrap for Rust — the shared init pattern of the WyattAu estate, wiring **logs** (`tracing_subscriber`), **metrics** (`metrics-kit`), and **traces** (`opentelemetry-otlp`) in a single fallible call instead of six hand-rolled dialects of the same 40–80 lines.
+
+- [CHANGELOG.md](CHANGELOG.md)
+- [Cargo.toml](Cargo.toml)
+- [README.md](README.md)
+- [SECURITY.md](SECURITY.md)
+- [src](src/)
+- [supply-chain](supply-chain/)
+- [tests](tests/)
