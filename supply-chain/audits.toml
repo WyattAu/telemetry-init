@@ -1,6 +1,31 @@
 
 # cargo-vet audits file
 
+[[audits.metrics-kit]]
+who = "WyattAu <wyatt_au@protonmail.com>"
+criteria = "safe-to-deploy"
+version = "1.0.0"
+
+[[audits.serde]]
+who = "WyattAu <wyatt_au@protonmail.com>"
+criteria = "safe-to-deploy"
+version = "1.0.230"
+
+[[audits.serde_core]]
+who = "WyattAu <wyatt_au@protonmail.com>"
+criteria = "safe-to-deploy"
+version = "1.0.230"
+
+[[audits.serde_derive]]
+who = "WyattAu <wyatt_au@protonmail.com>"
+criteria = "safe-to-deploy"
+version = "1.0.230"
+
+[[audits.serde_json]]
+who = "WyattAu <wyatt_au@protonmail.com>"
+criteria = "safe-to-deploy"
+version = "1.0.157"
+
 [[audits.telemetry-init]]
 criteria = "safe-to-deploy"
 version = "0.1.1"
@@ -10,3 +35,8 @@ notes = "WyattAu first-party crate; reviewed as the original in-tree implementat
 criteria = "safe-to-run"
 version = "0.1.1"
 notes = "WyattAu first-party crate; reviewed as the original in-tree implementation."
+
+[[audits.telemetry-init]]
+who = "WyattAu <wyatt_au@protonmail.com>"
+criteria = "safe-to-deploy"
+version = "1.0.1"
